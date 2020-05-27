@@ -11,19 +11,27 @@
 ***
 ## **1.3 Definició dels requisits del sistema**
 
-El sistema necessita diverses tecnologies: 
+El sistema necessita diverses tecnologies\*: 
 
-IoT2:
+**IoT2:**
 
 * Una placa Iot2
 
-Les seguents tecnologies poden estar allotjades tant a la maquina host, com al núvol o a una VM
+**LoRa:**
 
-MQTT:
+* GateWay LoRa
+* Antena per poder comunicar-te amb el GateWay(la placa IoT2 ja la porta incorporada)
+
+**Arduino.**
+
+
+_Les seguents tecnologies poden estar allotjades tant a la maquina host, com al núvol o a una VM:_
+
+**MQTT/MQTTS:**
 
 * Un broker MQTT
 
-Grafana:
+**Grafana:**
  
 * Linux, Windows o macOS
 
@@ -39,6 +47,14 @@ Grafana:
     * SQLite
 
 
+**NodeRed:**
 
+* node.js
 
+**Snap.**
 
+**InfluxDB.**
+
+***
+
+\* _Les tecnologies que nomès tenen el seu nom l'únic requeriment es la seva instal·lació_
