@@ -1,5 +1,14 @@
 # _**Estudi de viabilitat**_
 
+| Continguts        |
+| ------------- |
+|  [Establiment de l'abast del sistema](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/Estudi-de-viabilitat#11-establiment-de-labast-del-sistema)      | 
+| [Estudi de la situació actual](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/Estudi-de-viabilitat#12-estudi-de-la-situaci%C3%B3-actual)      | 
+| [Definició del requisits del sistema](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/Estudi-de-viabilitat#13-definici%C3%B3-dels-requisits-del-sistema) | 
+| [Definició del requisits del sistema](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/Estudi-de-viabilitat#13-definici%C3%B3-dels-requisits-del-sistema) | 
+| [Definició del requisits del sistema](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/Estudi-de-viabilitat#13-definici%C3%B3-dels-requisits-del-sistema) | 
+| [Definició del requisits del sistema](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/Estudi-de-viabilitat#13-definici%C3%B3-dels-requisits-del-sistema) | 
+
 ***
 ## 1.1 Establiment de l'abast del sistema
 
@@ -58,3 +67,16 @@ _Les seguents tecnologies poden estar allotjades tant a la maquina host, com al 
 ***
 
 \* _Les tecnologies que nomès tenen el seu nom l'únic requeriment es la seva instal·lació_
+
+***
+
+## 1.4 Estudi de les alternatives a la solució
+
+***
+
+## 1.5 Valoració de les alternatives 
+
+***
+
+## 1.6 Selecció de la solució
+
