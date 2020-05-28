@@ -42,6 +42,7 @@ En el meu projecte he utilitzat les següents tecnologies: MQTTS, LoRa, TheThing
 
 ## **1.2 Estudi de la situació actual**
 
+NOSE que poner
 
 ***
 ## **1.3 Definició dels requisits del sistema**
