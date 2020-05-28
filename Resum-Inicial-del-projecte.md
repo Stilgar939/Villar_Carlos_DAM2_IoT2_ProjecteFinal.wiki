@@ -73,3 +73,5 @@ In this project the following technologies will be used to show their use:
 ***
 
 ### Diagrama de Gantt
+
+![alt text](https://github.com/Stilgar939/IoT2_ProjecteFinal/blob/master/WikiSRC/Projecte%20Final%20DAM2.png "Diagrama de Gantt")
