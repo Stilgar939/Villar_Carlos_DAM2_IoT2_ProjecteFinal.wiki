@@ -3,7 +3,7 @@
 |  [2.1 Definició del sistema](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/An%C3%A0lisi-del-sistema#21-definici%C3%B3-del-sistema)      | 
 | [2.2 Establiment dels requisits](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/An%C3%A0lisi-del-sistema#22-establiment-dels-requisits)      | 
 | [2.3 Definició d'interfícies d'usuari](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/An%C3%A0lisi-del-sistema#23-definici%C3%B3-dinterficies-dusuari) | 
-| [2.4 Especificació del pla de proves](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/Estudi-de-viabilitat#14-estudi-de-les-alternatives-a-la-soluci%C3%B3) | 
+| [2.4 Especificació del pla de proves](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/An%C3%A0lisi-del-sistema#24-especificaci%C3%B3-del-pla-de-proves) | 
 
 ## 2.1 Definició del Sistema.
 
