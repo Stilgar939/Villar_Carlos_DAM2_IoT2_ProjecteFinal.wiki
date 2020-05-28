@@ -26,10 +26,9 @@ En aquest projecte s'utilitzaran les següents tecnologies per mostrar el seu ú
 ***
 
 _**Castellano:**_ 
+En este proyecto se mostrará como controlar remotamente una placa, recoger datos, enviar-los y recibir-los mediante diferentes tecnologías utilizando IoT, en este proyecto se utilizara la Placa IoT_02, que posee una ESP32 y un BME280 (entre otras cosas) y usarlo como método educativo para enseñar bases de Iot a alumnos.
 
-In this project I will show how to remotely control a board, collect data, send and receive them through different technologies using IoT, in this project we will be using the IoT_02 Board, which consists of an ESP32 and a BME280 (among other things) and use it as an educational method to teach Iot foundations to students.
-
-In this project the following technologies will be used to show their use:
+En este proyecto se utilizaran las siguientes tecnologías para mostrar su uso:
 * [Placa IoT-2](https://github.com/jordibinefa/IoT-02)
 
 *  [MQTTS](http://mqtt.org/)
@@ -50,9 +49,10 @@ In this project the following technologies will be used to show their use:
 
 _**English:**_
 
-En este proyecto se mostrará como controlar remotamente una placa, recoger datos, enviar-los y recibir-los mediante diferentes tecnologías utilizando IoT, en este proyecto se utilizara la Placa IoT_02, que posee una ESP32 y un BME280 (entre otras cosas) y usarlo como método educativo para enseñar bases de Iot a alumnos.
+In this project I will show how to remotely control a board, collect data, send and receive them through different technologies using IoT, in this project we will be using the IoT_02 Board, which consists of an ESP32 and a BME280 (among other things) and use it as an educational method to teach Iot foundations to students.
 
-En este proyecto se utilizaran las siguientes tecnologías para mostrar su uso:
+In this project the following technologies will be used to show their use:
+
 * [Placa IoT-2](https://github.com/jordibinefa/IoT-02)
 
 *  [MQTTS](http://mqtt.org/)
