@@ -124,7 +124,7 @@ _**Com alternatives he trobat:**_
 
 **Alternativa a LoRa ->**
 
-* _SigFox:_ El projecte de LoRa es un projecte de software lliure aixo fa que els GateWay els posin els propis usuaris o hagin de ser creats, això amb Sigfox no pasa, te una cobertura total a tota Europa, i no es software propietari.
+* _SigFox:_ El projecte de LoRa es un projecte de software lliure aixo fa que els GateWay els posin els propis usuaris o hagin de ser creats, això amb Sigfox no pasa, te una cobertura total a tota Europa, i per això es software propietari.
 
 ***
 
@@ -136,5 +136,5 @@ Un cop feta d'investigació sobre les diferents tecnologies que poden ser emprad
 
 ## 1.6 Selecció de la solució
 
-Les opcions que han sigut escollides han sigut per dues raons, la primera es el coneixement, totes les tecnologies, excloent LoRa(Otaa) han estat explicades a classe durant el curs escolar per tant no tenia que aprendre tecnologies noves, la segona raó, també molt importat son les llicencies, tot l'emprat durant aquest projecte es software lliure, i, tal com he exposat a dalt, aquest projecte esta basat en l'aprenentatge d'iot amb la placa IoT02 per tant que el software no sigui propietari es extremadament important. 
+Les opcions que han sigut escollides han sigut per dues raons, la primera es el coneixement, totes les tecnologies, excloent LoRa(Otaa) han estat explicades a classe durant el curs escolar per tant no tenia que aprendre tecnologies noves tot i que he aprofundit el meu coneixement de manera molt gran en els camps alhora de fer el projecte, la segona raó, també molt importat son les llicencies, tot l'emprat durant aquest projecte es software lliure, i, tal com he exposat a dalt, aquest projecte esta basat en l'aprenentatge d'iot amb la placa IoT02 per tant que el software no sigui propietari es extremadament important. 
 ***
