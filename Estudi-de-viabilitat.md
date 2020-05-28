@@ -1,4 +1,3 @@
-# _**Estudi de viabilitat**_
 
 | Continguts        |
 | ------------- |
