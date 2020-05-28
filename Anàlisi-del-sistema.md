@@ -30,5 +30,6 @@ Els requisits d'aquest sistema ja han estat degudament explicats al punt 1.3 de 
 En aquest projecte hi ha dues interfícies d'usuari. La primera un dashboard al nodeRed i l'altre l'Snap. Tot i que les versions de LoRa poden tenir dashboard al NodeRed en aquest projecte les interfícies gràfiques fetes estan pensades per els Codis MQTTS.
 
 NodeRed: 
-![alt text](https://github.com/Stilgar939/IoT2_ProjecteFinal/blob/master/WikiSRC/Selecci%C3%B3n_808.png "DashBoard NodeRed")
+
+![alt text](https://github.com/Stilgar939/IoT2_ProjecteFinal/blob/master/WikiSRC/Selecci%C3%B3n_808.png "DashBoard NodeRed")![alt text](https://github.com/Stilgar939/IoT2_ProjecteFinal/blob/master/WikiSRC/Selecci%C3%B3n_809.png "DashBoard NodeRed")
 
