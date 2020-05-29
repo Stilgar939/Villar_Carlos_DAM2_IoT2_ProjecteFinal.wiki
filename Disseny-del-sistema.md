@@ -122,4 +122,8 @@ Els requisits d'aquest sistema ja han estat degudament explicats al punt 1.3 de 
 
 ## 3.3. Persistència de dades
 
-La persistència de dades que te el meu projecte es una base de dades gestionada per InfluxDB a on es guarden les dades del BME280 (Temperatura, Humitat i Pressió Atmosfèrica) i que Grafana recull per poder fer una grafica de aquestes dades
+La persistència de dades que te el meu projecte es una base de dades gestionada per InfluxDB a on es guarden les dades del BME280 (Temperatura, Humitat i Pressió Atmosfèrica) i que Grafana recull per poder fer una grafica de aquestes dades.
+
+Les raons per haver escollit aquest gestor de bases de dades es perquè permet i te optimitzat les insercions cada poc temps i les cerques, motius pels quals en recol·lector de dades meteorològiques es exactament el que es necessita. 
+
+InfluxDB tampoc te dependències externes i el seu llenguatge es semblant al SQL. Una de les desaventatges mes grans es que un cop posada un tipus de dada a una taula no es pot introduir un altre tipus, per tant si intentes introduir "15.96" i 15.96 des de flows diferents et donarà una excepció que no diu quin es el problema, si es desconeix aquest funcionament pot ocasionar pèrdua d'hores de treball i mals de cap.
