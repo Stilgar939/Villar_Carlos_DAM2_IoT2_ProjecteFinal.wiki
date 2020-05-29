@@ -1,9 +1,8 @@
 | Continguts        |
 | ------------- |
-|  [2.1 Definició del sistema](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/An%C3%A0lisi-del-sistema#21-definici%C3%B3-del-sistema)      | 
-| [2.2 Establiment dels requisits](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/An%C3%A0lisi-del-sistema#22-establiment-dels-requisits)      | 
-| [2.3 Definició d'interfícies d'usuari](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/An%C3%A0lisi-del-sistema#23-definici%C3%B3-dinterficies-dusuari) | 
-| [2.4 Especificació del pla de proves](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/An%C3%A0lisi-del-sistema#24-especificaci%C3%B3-del-pla-de-proves) | 
+|  [3.1 Arquitectura del sistema](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/Disseny-del-sistema#31-arquitectura-del-sistema)      | 
+| [3.2 Revisió de casos d'ús](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/Disseny-del-sistema#32-revisi%C3%B3-de-casos-d%C3%BAs)      | 
+| [3.3 Pèrsistencia de dades](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/Disseny-del-sistema#33-persist%C3%A8ncia-de-dades) | 
 
 ## 3.1. Arquitectura del sistema
 
