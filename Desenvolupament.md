@@ -9,13 +9,13 @@
 
 ![alt text](https://github.com/Stilgar939/IoT2_ProjecteFinal/blob/master/WikiSRC/Projecte%20Final%20DAM2.png "Diagrama de Gantt")
 
-4.2 Desenvolupament
+## 4.2 Desenvolupament
 
-// MQTTS 
 
-// LORA
+## 4.3 Documentació tècnica del programari
 
-//NodeRed (Part comuna)
+#### [MQTTS](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/MQTT-MQTTS) 
 
-4.3 Documentació tècnica del programari.
+#### [LORA](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/LoRa)
 
+#### [NodeRed, Grafana i Bots](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/NodeRed,-Grafana-i-Bots)
