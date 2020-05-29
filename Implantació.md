@@ -1,5 +1,3 @@
-5. Implantació.
-5.1. Formació.
-5.2. Implantació del sistema i proves.
-5.3. Nivell de serveis.
-5.4. Aceptació del sistema.
+## 5.1 Formació
+
+Al ser un projecte enfocat al aprenentatge, el projecte en si es la formació que es rep.
