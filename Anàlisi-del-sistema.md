@@ -1,9 +1,8 @@
 | Continguts        |
 | ------------- |
 |  [2.1 Definició del sistema](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/An%C3%A0lisi-del-sistema#21-definici%C3%B3-del-sistema)      | 
-| [2.2 Establiment dels requisits](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/An%C3%A0lisi-del-sistema#22-establiment-dels-requisits)      | 
-| [2.3 Definició d'interfícies d'usuari](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/An%C3%A0lisi-del-sistema#23-definici%C3%B3-dinterficies-dusuari) | 
-| [2.4 Especificació del pla de proves](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/An%C3%A0lisi-del-sistema#24-especificaci%C3%B3-del-pla-de-proves) | 
+| [2.2 Definició d'interfícies d'usuari](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/An%C3%A0lisi-del-sistema#23-definici%C3%B3-dinterficies-dusuari) | 
+| [2.3 Especificació del pla de proves](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/An%C3%A0lisi-del-sistema#24-especificaci%C3%B3-del-pla-de-proves) | 
 
 ## 2.1 Definició del Sistema.
 
@@ -15,17 +14,7 @@ El sistema consta de varies tecnologies esmentades avanç. Al ser un projecte de
 
 Amb aquests codis es trameten i es reben dades tal com: Llegir temperatura, humitat i pressió atmosfèrica, escriure missatges per pantalla, canviar d'estat un relé i apagar i encendre diferents LEDS. 
 
-Un esquema general podria ser aquest: 
-
-// Poner esquema
-
-## 2.2 Establiment dels requisits
-
-Els requisits d'aquest sistema ja han estat degudament explicats al punt 1.3 de l'estudi de viabilitat
-
-[Enllaç als requisits](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/Estudi-de-viabilitat#13-definici%C3%B3-dels-requisits-del-sistema)
-
-## 2.3 Definició d'interficies d'usuari
+## 2.2 Definició d'interficies d'usuari
 
 En aquest projecte hi ha dues interfícies d'usuari. La primera un dashboard al nodeRed i l'altre l'Snap. Tot i que les versions de LoRa poden tenir dashboard al NodeRed en aquest projecte les interfícies gràfiques fetes estan pensades per els Codis MQTTS.
 
@@ -33,9 +22,11 @@ NodeRed: Amb una interfície intuitiva es pot controlar perfectament la placa IO
 
 ![alt text](https://github.com/Stilgar939/IoT2_ProjecteFinal/blob/master/WikiSRC/Selecci%C3%B3n_808.png "DashBoard NodeRed")![alt text](https://github.com/Stilgar939/IoT2_ProjecteFinal/blob/master/WikiSRC/Selecci%C3%B3n_809.png "DashBoard NodeRed Lectura")
 
-I ara l'Snap: //Falta
+I ara l'Snap: 
 
 ![alt text](https://github.com/Stilgar939/IoT2_ProjecteFinal/blob/master/WikiSRC/Selecci%C3%B3n_811.png "DashBoard Snap")
+
+Amb l'Snap algú que no tingui ni idea de programació o de les tecnologies a utilitzar pot utilitzar-les perfectament per la seva simplicitat, en el bloc de Snap a dalt podem observar com només clicant a la part de bloc s'executa l'ordre.
 
 ## 2.4 Especificació del pla de proves
 
