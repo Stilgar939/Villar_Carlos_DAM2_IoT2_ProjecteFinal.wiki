@@ -28,7 +28,7 @@ I ara l'Snap:
 
 Amb l'Snap algú que no tingui ni idea de programació o de les tecnologies a utilitzar pot utilitzar-les perfectament per la seva simplicitat, en el bloc de Snap a dalt podem observar com només clicant a la part de bloc s'executa l'ordre.
 
-## 2.4 Especificació del pla de proves
+## 2.3 Especificació del pla de proves
 
 En el codi Dashboard nodered he fet que el selector de text per defecte sigui Gran per tal que no hi hagi errors, si l'usuari escrivia un text sense escollir una mesura el text no s'imprimia per pantalla
 
