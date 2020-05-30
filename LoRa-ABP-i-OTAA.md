@@ -11,4 +11,5 @@ LoRa poseeix tres classes diferents A, B i C.
 * **C:**
 
 
-[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/ocpDEOXABWg/0.jpg)](http://www.youtube.com/watch?v=zlBPfmrEERE&feature=youtu.be)
+[![Carregar Codi a la Placa IOT02](http://img.youtube.com/vi/zlBPfmrEERE&feature=youtu.be/0.jpg)](http://www.youtube.com/watch?v=zlBPfmrEERE&feature=youtu.be)
+
