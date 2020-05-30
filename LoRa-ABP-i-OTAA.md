@@ -139,3 +139,56 @@ Després identifica si es tracta d'un numero o d'un text, en cas que es tracti d
 
 La part de NodeRed que te LoRa es quasi identica tant com per ABP com per OTAA, hi ha dues diferencies, la primera el device que s'utilitza i la segona que a la versió OTAA, com s'ha explicat avanç, hi ha un valor de mes, així que a la versió OTAA ha de ser tractat. Per explicar NodeRed a LoRa agafarem la versió OTAA.
 
+**Configuració de node LoRa:**
+
+Al node LoRa has d'afegir tres coses:
+
+* 1. L'id del dispositu.
+
+* 2. L'id de l'app
+
+* 3. L'acces key
+
+Totes tres poden ser trobades fàcilment a TheThingsNetwork.
+
+Primer es crea l'app amb l'acces key i l'id
+
+![LoRa](https://github.com/Stilgar939/Villar_Carlos_DAM2_IoT2_ProjecteFinal/blob/master/WikiSRC/Selecci%C3%B3n_865.png)
+
+i després es selecciona i s'afegeix el device id.
+
+![LoRa](https://github.com/Stilgar939/Villar_Carlos_DAM2_IoT2_ProjecteFinal/blob/master/WikiSRC/Selecci%C3%B3n_864.png)
+
+
+**UpLink:**
+
+La visió general de l'uplink(pujada de dades) es aquesta: 
+
+![LoRa](https://github.com/Stilgar939/Villar_Carlos_DAM2_IoT2_ProjecteFinal/blob/master/WikiSRC/Selecci%C3%B3n_863.png)
+
+Primerament quan arriben unes dades passen per aquesta funció: 
+
+![LoRa](https://github.com/Stilgar939/Villar_Carlos_DAM2_IoT2_ProjecteFinal/blob/master/WikiSRC/Selecci%C3%B3n_859.png)
+
+Que transforma les dades rebudes de bytes a String, un cop fet això s'envia l'String a una funció que divideix l'String en 4, 1 per cada valor (Temperatura, Humitat, Pressió, Missatge Rebut). La funció es aquesta:
+
+![LoRa](https://github.com/Stilgar939/Villar_Carlos_DAM2_IoT2_ProjecteFinal/blob/master/WikiSRC/Selecci%C3%B3n_860.png)
+
+I s'envien totes les dades menys Missatge rebut, a una funció que les passa d'String a Float (això es per que l'influx DB treballi amb floats i no pas amb Strings). La funció de parse es aquesta:
+
+![LoRa](https://github.com/Stilgar939/Villar_Carlos_DAM2_IoT2_ProjecteFinal/blob/master/WikiSRC/Selecci%C3%B3n_861.png)
+
+I s'insereix al InfluxDB, aquesta part continua al punt [4.3 NodeRed, Grafana i Bots.](https://github.com/Stilgar939/Villar_Carlos_DAM2_IoT2_ProjecteFinal/wiki/NodeRed,-Grafana-i-Bots)
+
+**DownLink:**
+
+Per fer DownLinks(baixada de dades) la versió LoRa no posseeix Interfície Gràfica (tot i que podria tenir-ne) i les insercions es faran directament des de el flow del NodeRed.
+
+![LoRa](https://github.com/Stilgar939/Villar_Carlos_DAM2_IoT2_ProjecteFinal/blob/master/WikiSRC/Selecci%C3%B3n_857.png)
+
+L'inject que hem fet passa per una funció que transforma l'String que hem injectat a Bytes per que passin a traves del GateWay:
+
+![LoRa](https://github.com/Stilgar939/Villar_Carlos_DAM2_IoT2_ProjecteFinal/blob/master/WikiSRC/Selecci%C3%B3n_858.png)
+
+Un cop transformat s'envia al gateWay utilitzant el node de Downlink
+
