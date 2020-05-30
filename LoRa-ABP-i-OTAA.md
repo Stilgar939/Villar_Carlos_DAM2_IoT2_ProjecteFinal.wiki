@@ -192,3 +192,23 @@ L'inject que hem fet passa per una funció que transforma l'String que hem injec
 
 Un cop transformat s'envia al gateWay utilitzant el node de Downlink
 
+## TheThingsNetwork
+
+Amb TheThingsNetwork podem mirar tot el que passi pel gateway si hi tenim acces (com es aquest cas). Anem a veure el que rep el GateWay.
+
+* Quan es fa la petició OTAA: 
+
+![LoRa](https://github.com/Stilgar939/Villar_Carlos_DAM2_IoT2_ProjecteFinal/blob/master/WikiSRC/Selecci%C3%B3n_866.png)
+
+* Quan la placa envia dades: 
+
+![LoRa](https://github.com/Stilgar939/Villar_Carlos_DAM2_IoT2_ProjecteFinal/blob/master/WikiSRC/Selecci%C3%B3n_867.png)
+
+Podem mirar-hi a dintre -> 
+
+![LoRa](https://github.com/Stilgar939/Villar_Carlos_DAM2_IoT2_ProjecteFinal/blob/master/WikiSRC/Selecci%C3%B3n_868.png)
+
+* Quan la placa rep dades: 
+
+![LoRa](https://github.com/Stilgar939/Villar_Carlos_DAM2_IoT2_ProjecteFinal/blob/master/WikiSRC/Selecci%C3%B3n_869.png)
+
