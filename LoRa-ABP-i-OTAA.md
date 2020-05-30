@@ -180,6 +180,11 @@ I s'envien totes les dades menys Missatge rebut, a una funció que les passa d'S
 
 I s'insereix al InfluxDB, aquesta part continua al punt [4.3 NodeRed, Grafana i Bots.](https://github.com/Stilgar939/Villar_Carlos_DAM2_IoT2_ProjecteFinal/wiki/NodeRed,-Grafana-i-Bots)
 
+Al Debugger del NodeRed podem apreciar els canvis que es produeixen cada cop que passa per una funció i el resultat final
+
+![LoRa](https://github.com/Stilgar939/Villar_Carlos_DAM2_IoT2_ProjecteFinal/blob/master/WikiSRC/Selecci%C3%B3n_871.png)
+
+
 **DownLink:**
 
 Per fer DownLinks(baixada de dades) la versió LoRa no posseeix Interfície Gràfica (tot i que podria tenir-ne) i les insercions es faran directament des de el flow del NodeRed.
