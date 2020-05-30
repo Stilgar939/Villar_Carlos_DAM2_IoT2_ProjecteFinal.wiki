@@ -9,3 +9,6 @@ LoRa poseeix tres classes diferents A, B i C.
 * **B:**
 
 * **C:**
+
+
+[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/ocpDEOXABWg/0.jpg)](http://www.youtube.com/watch?v=zlBPfmrEERE&feature=youtu.be)
