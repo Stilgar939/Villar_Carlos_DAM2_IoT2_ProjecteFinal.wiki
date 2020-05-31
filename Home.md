@@ -1,67 +1,48 @@
- 1. Estudi de viabilitat.
-    1. Establiment de l’abast del sistema.
+* [Resum Inicial](https://github.com/Stilgar939/Villar_Carlos_DAM2_IoT2_ProjecteFinal/wiki/Resum-Inicial-del-projecte)
 
-    1. Estudi de la situació actual.
+* [Pressupost](https://github.com/Stilgar939/Villar_Carlos_DAM2_IoT2_ProjecteFinal/wiki/Pressupost)
 
-    1. Definició dels requisits del sistema.
 
-    1. Estudi de les alternatives de solució.
+ 1. [Estudi de viabilitat](https://github.com/Stilgar939/Villar_Carlos_DAM2_IoT2_ProjecteFinal/wiki/Estudi-de-viabilitat).
 
-    1. Valoració de les alternatives.
+    1. [Establiment de l'abast del sistema](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/Estudi-de-viabilitat#11-establiment-de-labast-del-sistema).
 
-    1. Selecció de la solució.
+    1. [Estudi de la situació actual](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/Estudi-de-viabilitat#12-estudi-de-la-situaci%C3%B3-actual).
 
- 2. Anàlisi del sistema.
+    1. [Definició del requisits del sistema](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/Estudi-de-viabilitat#13-definici%C3%B3-dels-requisits-del-sistema).
 
-    1. Definició del sistema.
+    1. [Estudi de les alternatives a la solució](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/Estudi-de-viabilitat#14-estudi-de-les-alternatives-a-la-soluci%C3%B3).
 
-    2. Establiment de requisits.
+    1. [Valoració de les alternatives](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/Estudi-de-viabilitat#15-valoraci%C3%B3-de-les-alternatives). 
 
-    3. Definició d’interfícies d’usuari.
+    1. [Selecció de la solució](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/Estudi-de-viabilitat#16-selecci%C3%B3-de-la-soluci%C3%B3).
 
-    4. Especificació del pla de proves.
+ 2. [Anàlisi del sistema](https://github.com/Stilgar939/Villar_Carlos_DAM2_IoT2_ProjecteFinal/wiki/An%C3%A0lisi-del-sistema).
 
- 3. Disseny del sistema
+    1. [Definició del sistema](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/An%C3%A0lisi-del-sistema#21-definici%C3%B3-del-sistema).
 
-    1. Arquitectura del sistema.
+    2. [Definició d'interfícies d'usuari](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/An%C3%A0lisi-del-sistema#23-definici%C3%B3-dinterficies-dusuari).
 
-        1. Definició de nivells d’arquitectura del sistema.
+    3. [Especificació del pla de proves](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/An%C3%A0lisi-del-sistema#24-especificaci%C3%B3-del-pla-de-proves).
 
-        2. Especificació d’estàndards, normes de disseny i construcció.
+ 3. [Disseny del sistema](https://github.com/Stilgar939/Villar_Carlos_DAM2_IoT2_ProjecteFinal/wiki/Disseny-del-sistema)
 
-        3. Identificació de subsistemes.
+    1. [Arquitectura del sistema](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/Disseny-del-sistema#31-arquitectura-del-sistema).
 
-    2. Revisió de casos d’ús.
+    2. [Revisió de casos d'ús](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/Disseny-del-sistema#32-revisi%C3%B3-de-casos-d%C3%BAs).
 
-        1. Revisió dels subsistemes segons els casos d’ús.
+        1. Elecció de les llicències mes adequades
 
-        2. Elecció d’alternatives de components i llicències més adequades.
+    3. [Pèrsistencia de dades](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/Disseny-del-sistema#33-persist%C3%A8ncia-de-dades)
 
-        3. Especificacions de desenvolupament i proves.
+ 4. [Desenvolupament](https://github.com/Stilgar939/Villar_Carlos_DAM2_IoT2_ProjecteFinal/wiki/Desenvolupament).
+    1. [Planificació de les activitats de desenvolupament i integració de sistema](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/Disseny-del-sistema#31-arquitectura-del-sistema).
 
-        4. Requisits d’implantació.
+    2. [Documentació tècnica del programari](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/Disseny-del-sistema#33-persist%C3%A8ncia-de-dades).
+        1. [MQTTS](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/MQTT-MQTTS)
+        1. [LORA](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/LoRa)
+        1. [InfluxDB, Grafana i Bots](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/NodeRed,-Grafana-i-Bots)
 
-    3. Anàlisi paradigma estructurat / Orientat a Objectes
+ 5. [Manteniment i versions futures](https://github.com/Stilgar939/Villar_Carlos_DAM2_IoT2_ProjecteFinal/wiki/Manteniment-i-versions-futures.).
 
-    4. Disseny paradigma estructurat / Orientat a Objectes
-
-    5. Persistència de dades: XML / Anàlisi i disseny de bases de dades / ORM
-
- 4. Desenvolupament.
-    1. Planificació de les activitats de desenvolupament i integració de sistema.
-
-    2. Desenvolupament.
-
-    3. Documentació tècnica del programari.
-
- 5. Implantació.
-
-    1. Formació.
-
-    2. Implantació del sistema i proves.
-
-    3. Nivell de serveis.
-
-    4. Aceptació del sistema.
-
- 6. Manteniment i versions futures.
+* [Bibliografia](https://github.com/Stilgar939/Villar_Carlos_DAM2_IoT2_ProjecteFinal/wiki/Bibliografia)
