@@ -20,4 +20,4 @@ Un cop el codi s'ha pujat has de premer el botó de reset (el vermell).
 
 #### [LORA](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/LoRa)
 
-#### [NodeRed, Grafana i Bots](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/NodeRed,-Grafana-i-Bots)
+#### [InfluxDB, Grafana i Bots](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/NodeRed,-Grafana-i-Bots)
