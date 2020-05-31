@@ -6,7 +6,7 @@ Aquest projecte no cal de cap manteniment ja que serveix per explicar IOT, no es
 
 Al contrari que amb el manteniment les versions futures son important per ampliar l'espectre de coneixement que es rep alhora de cursar aquest projecte. Entre les ampliacions que es volen fer en un futur hi son:
 
-* **MQTTS** -> Enviar l'informació a traves de JSON per optimitzar i afegir coneixements.
+* **MQTTS** -> Enviar l'informació a traves de JSON per optimitzar. MQTT Dash.
 
 * **Snap** -> Afegir WebSockets.
 
