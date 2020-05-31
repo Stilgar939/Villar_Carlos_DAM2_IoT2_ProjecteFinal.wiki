@@ -24,7 +24,7 @@ NodeRed: Amb una interfície intuitiva es pot controlar perfectament la placa IO
 
 I ara l'Snap: 
 
-![alt text](https://github.com/Stilgar939/IoT2_ProjecteFinal/blob/master/WikiSRC/Selecci%C3%B3n_811.png "DashBoard Snap")
+![alt text](https://github.com/Stilgar939/IoT2_ProjecteFinal/blob/master/WikiSRC/Selecci%C3%B3n_896.png "DashBoard Snap")
 
 Amb l'Snap algú que no tingui ni idea de programació o de les tecnologies a utilitzar pot utilitzar-les perfectament per la seva simplicitat, en el bloc de Snap a dalt podem observar com només clicant a la part de bloc s'executa l'ordre.
 
