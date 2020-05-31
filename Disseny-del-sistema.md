@@ -113,11 +113,6 @@ Alhora d'enviar el mètode es molt semblant, prems un trigger(boto, switch, etc.
    * Grafana: Apache License.
    * InfluxDB: MIT License.
 
-* ### 3.2.2. Requisits d’implantació.
-
-Els requisits d'aquest sistema ja han estat degudament explicats al punt 1.3 de l'estudi de viabilitat
-
-[Enllaç als requisits](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/Estudi-de-viabilitat#13-definici%C3%B3-dels-requisits-del-sistema)
 
 ## 3.3. Persistència de dades
 
