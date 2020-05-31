@@ -40,8 +40,8 @@
 
     2. [Documentació tècnica del programari](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/Disseny-del-sistema#33-persist%C3%A8ncia-de-dades).
         1. [MQTTS](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/MQTT-MQTTS)
-        1. [LORA](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/LoRa)
-        1. [InfluxDB, Grafana i Bots](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/NodeRed,-Grafana-i-Bots)
+        1. [LORA](https://github.com/Stilgar939/Villar_Carlos_DAM2_IoT2_ProjecteFinal/wiki/LoRa-ABP-i-OTAA)
+        1. [InfluxDB, Grafana i Bots](https://github.com/Stilgar939/Villar_Carlos_DAM2_IoT2_ProjecteFinal/wiki/InfluxDB,-Grafana-i-Bots)
 
  5. [Manteniment i versions futures](https://github.com/Stilgar939/Villar_Carlos_DAM2_IoT2_ProjecteFinal/wiki/Manteniment-i-versions-futures.).
 
