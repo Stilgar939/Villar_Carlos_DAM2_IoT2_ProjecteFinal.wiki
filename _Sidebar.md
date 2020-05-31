@@ -1,12 +1,7 @@
 * [Resum Inicial](https://github.com/Stilgar939/Villar_Carlos_DAM2_IoT2_ProjecteFinal/wiki/Resum-Inicial-del-projecte)
-
 * [Pressupost](https://github.com/Stilgar939/Villar_Carlos_DAM2_IoT2_ProjecteFinal/wiki/Pressupost)
-
-
  1. [Estudi de viabilitat](https://github.com/Stilgar939/Villar_Carlos_DAM2_IoT2_ProjecteFinal/wiki/Estudi-de-viabilitat).
-
     1. [Establiment de l'abast del sistema](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/Estudi-de-viabilitat#11-establiment-de-labast-del-sistema).
-
     1. [Estudi de la situació actual](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/Estudi-de-viabilitat#12-estudi-de-la-situaci%C3%B3-actual).
 
     1. [Definició del requisits del sistema](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/Estudi-de-viabilitat#13-definici%C3%B3-dels-requisits-del-sistema).
