@@ -41,7 +41,26 @@ En el meu projecte he utilitzat les següents tecnologies: MQTTS, LoRa, TheThing
 
 ## **1.2 Estudi de la situació actual**
 
-NOSE que poner
+Alhora de fer l'estudi de la situació actual he escollit diferents plaques que hi són ara mateix al mercat, totes poden fer les connexions adients. 
+
+* [WhiteCat Board](https://whitecatboard.org/)
+
+![Board](https://i.ytimg.com/vi/0O-LGh4O1yc/maxresdefault.jpg)
+
+* [IOT_ttnCat](https://github.com/jordibinefa/IoT_ttnCat)
+
+* [Arduino MKR WAN 1300](https://store.arduino.cc/arduino-mkr-wan-1300-lora-connectivity-1414)
+
+* [PLB-IoT-I2C](https://github.com/jordibinefa/PLB-IoT-I2C):
+
+
+* ttGO LoRa
+
+![Board](https://ae01.alicdn.com/kf/H5fd8d07dd8cb42e8934a44644c5335f5r.jpg)
+
+* ESP8266 Witty
+
+![Board](https://protosupplies.com/wp-content/uploads/2019/02/ESP8266-Witty-Cloud-Module.jpg)
 
 ***
 ## **1.3 Definició dels requisits del sistema**
@@ -57,7 +76,9 @@ El sistema necessita diverses tecnologies\*:
 * GateWay LoRa
 * Antena per poder comunicar-te amb el GateWay(la placa IoT2 ja la porta incorporada)
 
-**Arduino.**
+**Arduino**
+
+* Biblioteques LMIC
 
 
 _Les seguents tecnologies poden estar allotjades tant a la maquina host, com al núvol o a una VM:_
