@@ -143,11 +143,11 @@ La part de NodeRed que te LoRa es quasi identica tant com per ABP com per OTAA, 
 
 Al node LoRa has d'afegir tres coses:
 
-* 1. L'id del dispositu.
+* L'id del dispositu.
 
-* 2. L'id de l'app
+* L'id de l'app
 
-* 3. L'acces key
+* L'acces key
 
 Totes tres poden ser trobades fàcilment a TheThingsNetwork.
 
