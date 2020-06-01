@@ -29,7 +29,8 @@ En el meu projecte he utilitzat les següents tecnologies: MQTTS, LoRa, TheThing
 
 * **Arduino:** Arduino es un IDE que permeteix carregar codi i programar pel àmbit d'IoT.
 
-* **NodeRed:** NodeRed es un software que permet connectar el hardware entre si. 
+* **NodeRed:** Node-RED és una eina de programació visual. Mostra visualment les relacions i funcions, i permet a l'usuari programar sense haver d'escriure una línia. Node-RED és un editor de flux basat en el navegador on es pot afegir o eliminar nodes i connectar-los entre si per tal de fer que es comuniquin entre ells.
+
 
 * **Snap:** Es un software que te un alt nivell d'abstracció, per tant, permet a gent que no te alts coneixements en el àmbit de programació i/o informàtica pugi controlar un hardware.
 
