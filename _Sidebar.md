@@ -32,9 +32,9 @@
     3. [Pèrsistencia de dades](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/Disseny-del-sistema#33-persist%C3%A8ncia-de-dades)
 
  4. [Desenvolupament](https://github.com/Stilgar939/Villar_Carlos_DAM2_IoT2_ProjecteFinal/wiki/Desenvolupament).
-    1. [Planificació de les activitats de desenvolupament i integració de sistema](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/Disseny-del-sistema#31-arquitectura-del-sistema).
+    1. [Planificació de les activitats de desenvolupament i integració de sistema](https://github.com/Stilgar939/Villar_Carlos_DAM2_IoT2_ProjecteFinal/wiki/Desenvolupament#41-planificaci%C3%B3-de-les-activitats-de-desenvolupament-i-integraci%C3%B3-de-sistema).
 
-    2. [Documentació tècnica del programari](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/Disseny-del-sistema#33-persist%C3%A8ncia-de-dades).
+    2. [Documentació tècnica del programari](https://github.com/Stilgar939/Villar_Carlos_DAM2_IoT2_ProjecteFinal/wiki/Desenvolupament#42-documentaci%C3%B3-t%C3%A8cnica-del-programari).
         1. [MQTTS](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/MQTT-MQTTS)
         1. [LORA](https://github.com/Stilgar939/Villar_Carlos_DAM2_IoT2_ProjecteFinal/wiki/LoRa-ABP-i-OTAA)
         1. [InfluxDB, Grafana i Bots](https://github.com/Stilgar939/Villar_Carlos_DAM2_IoT2_ProjecteFinal/wiki/InfluxDB,-Grafana-i-Bots)
