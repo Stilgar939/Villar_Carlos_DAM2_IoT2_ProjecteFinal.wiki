@@ -105,6 +105,10 @@ L'snap permet que usuaris que no tenen ni idea pugi fer servir la placa sense ca
 
 ![MQTTS](https://github.com/Stilgar939/Villar_Carlos_DAM2_IoT2_ProjecteFinal/blob/master/WikiSRC/Selecci%C3%B3n_896.png)
 
+Exemple de com funciona l'Snap:
+
+[![Carregar Codi a la Placa IOT02](http://img.youtube.com/vi/gSruMDWyRiQ/0.jpg)](http://www.youtube.com/watch?v=gSruMDWyRiQ)
+
 
 ## NodeRed DashBoard:
 
