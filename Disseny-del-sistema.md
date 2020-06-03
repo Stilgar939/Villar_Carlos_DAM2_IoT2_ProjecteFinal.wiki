@@ -28,7 +28,8 @@ Conversors ByteToFloat/String:
 
 ```var tr = Buffer.from(msg.payload);```
 * Arduino:
-```void vSwap(byte* a, byte* b) {
+```
+void vSwap(byte* a, byte* b) {
   byte byAux = *b;
 
   *b = *a;
