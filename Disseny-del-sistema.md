@@ -16,7 +16,7 @@ Filtrem si es la nostra MAC (com ja he explicat amb anterioritat per evitar dade
 
 Hi ha dues formes de seleccionar les accions per les quals les dades s'enviaran dades, la primera directament desde el nodered, o desde el dashboard. Quan prems un botó, un switch o introdueixes un text s'envia un missatge i un topic que el codi de la placa IOT02 s'encarregarà de gestionar-lo i executar l'ordre que se li ha encomanat.
 
-![alt text](https://github.com/Stilgar939/IoT2_ProjecteFinal/blob/master/WikiSRC/Diagrama%20MQTTS.png "Arquitectura MQTT")
+![alt text](https://github.com/Stilgar939/Villar_Carlos_DAM2_IoT2_ProjecteFinal/blob/master/WikiSRC/Diagrama%20MQTTSOK.png "Arquitectura MQTT")
 
 **LoRa:**
 
