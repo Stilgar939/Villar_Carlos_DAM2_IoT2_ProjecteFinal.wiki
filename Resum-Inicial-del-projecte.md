@@ -11,7 +11,7 @@ En aquest projecte s'utilitzaran les següents tecnologies per mostrar el seu ú
 
 *  [MQTTS](http://mqtt.org/)
 
-*  [LoRa](https://lora-alliance.org/) (tanto la version OTAA como la ABP) conjuntamente con [TheThingsNetwork](https://www.thethingsnetwork.org/)
+*  [LoRa](https://lora-alliance.org/) (tant la versió OTAA com la ABP) conjuntamente con [TheThingsNetwork](https://www.thethingsnetwork.org/)
 
 *  [Arduino](https://www.arduino.cc/)
 
